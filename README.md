@@ -7,7 +7,7 @@
 ### building tools, trackers and tiny web toys
 
 [![site](https://img.shields.io/badge/refrased.dev-0d0d0f?style=for-the-badge&logo=vercel&logoColor=ff4655)](https://refrased.dev)
-[![email](https://img.shields.io/badge/contact@refrased.dev-0d0d0f?style=for-the-badge&logo=maildotru&logoColor=ff4655)](mailto:contact@refrased.dev)
+[![email](https://img.shields.io/badge/ansari@refrased.dev-0d0d0f?style=for-the-badge&logo=maildotru&logoColor=ff4655)](mailto:ansari@refrased.dev)
 
 </div>
 
@@ -48,11 +48,11 @@ also on the site: [8 browser games](https://refrased.dev/games) — Snake, 2048,
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Refrased&show_icons=true&hide_border=true&bg_color=0d0d0f&title_color=ff4655&icon_color=ff4655&text_color=c9c6bf&ring_color=ff4655" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=Refrased&custom_title=Refrased%27s%20GitHub%20Stats&show_icons=true&hide_border=true&bg_color=0d0d0f&title_color=ff4655&icon_color=ff4655&text_color=c9c6bf&ring_color=ff4655" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Refrased&layout=compact&hide_border=true&bg_color=0d0d0f&title_color=ff4655&text_color=c9c6bf" alt="Top languages" />
 
 <br/><br/>
 
-**get in touch** — [contact@refrased.dev](mailto:contact@refrased.dev) · [refrased.dev](https://refrased.dev)
+**get in touch** — [ansari@refrased.dev](mailto:ansari@refrased.dev) · [refrased.dev](https://refrased.dev)
 
 </div>
